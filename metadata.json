@@ -1,0 +1,6 @@
+{
+  "name": "Pratishtha Agro Sales",
+  "description": "Authorised dealer for Combine Harvesters and Sugarcane Harvesters across Maharashtra and Karnataka, headquartered in Dharashiv with a regional hub in Vijapur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
